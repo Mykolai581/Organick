@@ -1,0 +1,163 @@
+.main__choose {
+  position: relative;
+  background-color: rgba(241, 239, 240, 0.8);
+}
+
+.choose__image1 {
+  top: 0px;
+  left: 0px;
+}
+
+.choose__image2 {
+  bottom: 0px;
+  left: 0px;
+  top: 500px;
+}
+
+.choose__image3 {
+  top: 0px;
+  right: 1000px;
+}
+
+.choose__image4 {
+  top: 0px;
+  right: 0px;
+  z-index: 2;
+}
+
+.choose__image5 {
+  bottom: 0;
+  right: 0px;
+}
+.image {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+.choose__container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 830px;
+  gap: 72px;
+  z-index: 2;
+}
+.choose__content {
+  max-width: 530px;
+}
+.choose__top-title {
+  margin-bottom: 32px;
+}
+
+.choose__title {
+  font-size: 70px;
+  font-weight: 600;
+  max-width: 530px;
+  line-height: 1.1;
+  margin-bottom: 40px;
+}
+.choose__image {
+  position: relative;
+  max-width: 1534px;
+}
+
+.choose__image img {
+  max-width: 100%;
+}
+
+.choose__image .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(241, 239, 240, 0.8);
+}
+
+@media (max-width: 1865px) {
+  .choose__image4,
+  .choose__image5 {
+    display: none;
+  }
+}
+
+@media (max-width: 1400px) {
+  .choose__image3,
+  .choose__image4,
+  .choose__image5 {
+    display: none;
+  }
+}
+
+@media (max-width: 1301px) {
+  .choose__container {
+    padding-top: 100px;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 830px;
+    z-index: 0;
+  }
+  .choose__image4 {
+    display: block;
+  }
+
+  .choose__image {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .choose__image2 {
+    z-index: 5;
+  }
+
+  .choose__container {
+    z-index: 2;
+  }
+
+  .choose__top-title {
+    font-size: 27px;
+  }
+
+  .choose__title {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .main__choose {
+    padding-bottom: 0px;
+  }
+}
+
+@media (max-width: 509px) {
+  .main__choose {
+    padding-bottom: 100px;
+  }
+
+  .choose__image2 {
+    display: none;
+  }
+
+  .choose__container {
+    height: 485px;
+  }
+}
+
+@media (max-width: 400px) {
+  .main__choose {
+    padding-bottom: 0px;
+  }
+
+  .choose__image1 {
+    display: none;
+  }
+
+  .choose__top-title {
+    font-size: 23px;
+  }
+
+  .choose__title {
+    font-size: 40px;
+  }
+}

@@ -1,0 +1,211 @@
+.footer {
+  padding-top: 100px;
+}
+.footer__container {
+  border-bottom: 1px solid #d4d4d4;
+  padding-bottom: 120px;
+}
+.footer__subscribe {
+  background-image: url("../../../img/footer/Image.jpg");
+  background-position: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  max-width: 100%;
+  max-width: 1400px;
+  height: 323px;
+  padding: 0px 81px;
+  margin: 0 auto;
+  border-radius: 30px;
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  box-sizing: border-box;
+}
+
+.title-subscribe {
+  flex: 1 1 auto;
+}
+
+.subscribe__title {
+  font-size: 50px;
+  color: #fff;
+  max-width: 370px;
+  font-weight: 600;
+}
+
+.subscribe__form {
+  display: flex;
+  gap: 7px;
+}
+.subscribe__input {
+  font-family: "Roboto";
+  padding: 0px 60px;
+  font-size: 18px;
+  border-radius: 25px;
+}
+
+.footer__organick {
+  padding-top: 120px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.organick__item {
+  font-size: 18px;
+  color: #525c60;
+}
+.item-organick-first {
+  border-right: 1px solid #d4d4d4;
+  text-align: end;
+  padding-right: 51px;
+  order: 1;
+}
+
+.organick__title {
+  font-size: 30px;
+  color: #274c5b;
+  font-weight: 600;
+  margin-bottom: 57px;
+}
+.organick__email,
+.organick__phone {
+  margin-bottom: 42px;
+}
+
+.email__title,
+.phone__title,
+.address__title {
+  color: #274c5b;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.item-organick-second {
+  text-align: center;
+  order: 2;
+}
+.organick__logo {
+  margin-bottom: 25px;
+}
+.oraganick__text {
+  line-height: 1.5;
+  max-width: 543px;
+  margin-bottom: 55px;
+}
+
+.item-organick-third {
+  border-left: 1px solid #d4d4d4;
+  padding-left: 51px;
+  order: 3;
+}
+.organick__page {
+  margin-bottom: 27px;
+}
+
+.footer__bottom-text {
+  text-align: center;
+  padding: 25px 0px;
+  color: #525c60;
+}
+
+.footer__bottom-text span {
+  font-weight: 700;
+}
+
+@media (max-width: 1200px) {
+  .footer__subscribe {
+    flex-direction: column;
+    padding: 40px;
+  }
+}
+
+@media (max-width: 860px) {
+  .footer__container {
+    padding-bottom: 60px;
+  }
+
+  .footer__organick {
+    flex-direction: column;
+    gap: 100px;
+  }
+
+  .item-organick-first {
+    order: 2;
+    text-align: start;
+    border-right: none;
+    padding-right: 0px;
+  }
+
+  .item-organick-second {
+    order: 1;
+  }
+
+  .item-organick-third {
+    order: 3;
+    text-align: start;
+    border-left: none;
+    padding-left: 0px;
+  }
+
+  .organick__title {
+    font-size: 30px;
+    color: #274c5b;
+    font-weight: 600;
+    margin-bottom: 35px;
+  }
+  .organick__email,
+  .organick__phone {
+    margin-bottom: 30px;
+  }
+
+  .email__title,
+  .phone__title,
+  .address__title {
+    color: #274c5b;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .oraganick__text {
+    margin-bottom: 30px;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer__subscribe {
+    text-align: center;
+  }
+
+  .subscribe__title {
+    font-size: 35px;
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer__subscribe {
+    height: 400px;
+  }
+
+  .subscribe__form {
+    flex-direction: column;
+  }
+
+  .subscribe__input {
+    padding: 20px 60px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 400px) {
+  .subscribe__title {
+    font-size: 30px;
+  }
+
+  .subscribe__input {
+    padding: 20px 35px;
+  }
+}

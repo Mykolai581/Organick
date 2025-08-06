@@ -1,0 +1,27 @@
+.main__aboutUs {
+  padding-top: 250px;
+  padding-bottom: 250px;
+  position: relative;
+  background-image: url("../../../img/aboutUs/Image-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  box-sizing: border-box;
+  height: 450px;
+}
+
+.aboutUs__title {
+  font-size: 70px;
+}
+
+@media (max-width: 500px) {
+  .aboutUs__title {
+    font-size: 50px;
+  }
+}

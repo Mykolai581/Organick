@@ -1,0 +1,18 @@
+.main__servicesUs {
+  padding-top: 250px;
+  padding-bottom: 250px;
+  position: relative;
+  background-image: url("../../../img/servicesUs/Image-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  align-items: center;
+  display: flex;
+  flex-grow: 1;
+  box-sizing: border-box;
+  height: 450px;
+}

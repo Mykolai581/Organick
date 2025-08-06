@@ -1,0 +1,49 @@
+.main__teamExperts {
+  padding-top: 85px;
+  padding-bottom: 85px;
+}
+
+.teamExperts__content {
+  text-align: center;
+  margin-bottom: 66px;
+}
+
+.teamExperts__top-title {
+  margin-bottom: 24px;
+}
+
+.teamExperts__title {
+  margin-bottom: 24px;
+}
+
+.teamExperts__text {
+  max-width: 852px;
+  margin: 0 auto;
+}
+
+.teamExperts__items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 27px;
+  row-gap: 42px;
+}
+
+@media (max-width: 767.98px) {
+  .main__teamExperts {
+    padding-top: 75px;
+    padding-bottom: 75px;
+  }
+
+  .teamExperts__content {
+    margin-bottom: 40px;
+  }
+
+  .teamExperts__top-title {
+    margin-bottom: 15px;
+  }
+
+  .teamExperts__title {
+    margin-bottom: 15px;
+  }
+}

@@ -1,0 +1,41 @@
+.count {
+  flex: 0 1 200px;
+  min-width: 200px;
+  max-width: 250px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #f1f1f1;
+  border-radius: 50%;
+  border: 5px solid #7eb693;
+  box-sizing: border-box;
+}
+
+.count__number {
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.count__title {
+  font-size: 18px;
+}
+
+@media (max-width: 767.98px) {
+  .count {
+    flex: 0 1 200px;
+    min-width: 100px;
+    max-width: 160px;
+    height: 150px;
+  }
+
+  .count__number {
+    font-size: 30px;
+  }
+
+  .count__title {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,401 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans:300,regular,500,600,700,800,300italic,italic,500italic,600italic,700italic,800italic);
+@import url(https://fonts.googleapis.com/css?family=Roboto:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+@import url(https://fonts.googleapis.com/css?family=Yellowtail:regular);
+
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus,
+:active {
+  outline: none;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+  display: block;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1;
+  font-size: 14px;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+a,
+a:visited {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+[class*="__container"] {
+  max-width: 1596px;
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+
+body {
+  font-family: "Open Sans", "Roboto", "Yellowtail";
+  background-color: #fff;
+  color: #274c5b;
+  font-weight: 500;
+  overflow-x: hidden;
+  margin: 0px;
+  padding: 0px;
+  min-width: 320px;
+  position: relative;
+}
+
+#root {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  overflow: clip;
+}
+
+.main {
+  flex: 1 1 auto;
+}
+
+/*===============*/
+
+.top-title {
+  font-family: "Yellowtail";
+  color: #68a47f;
+  font-size: 36px;
+}
+
+.title {
+  font-size: 50px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.text {
+  font-size: 18px;
+  color: #525c60;
+  line-height: 1.4;
+  font-weight: 400;
+}
+
+.products__carts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 120px;
+}
+
+@media (max-width: 1570px) {
+  .products__carts {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 783px) {
+  .products__carts {
+    gap: 60px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .title {
+    font-size: 35px;
+  }
+
+  .text {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 530px) {
+  .title {
+    font-size: 30px;
+  }
+
+  .text {
+    font-size: 15px;
+  }
+}
+
+.button {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  padding: 30px 40px;
+  color: #fff;
+  font-size: 25px;
+  background-color: #274c5b;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover {
+  background-color: #19343f;
+  box-shadow: 0 2px 4px rgba(17, 17, 17, 0.2);
+}
+
+@media (max-width: 500px) {
+  .button {
+    font-size: 20px;
+    padding: 25px 35px;
+  }
+}
+
+@media (max-width: 400px) {
+  .button {
+    font-size: 18px;
+    padding: 23px 33px;
+  }
+}
+
+.organick__links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.oraganick__link {
+  padding: 20px 25px;
+  background-color: #eff6f1;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  transition: all 0.1s ease 0.1s;
+}
+
+.oraganick__link:hover {
+  background-color: #7eb693;
+}
+
+/*============================================================*/
+.team__items {
+  display: flex;
+  justify-content: center;
+  gap: 27px;
+  margin-bottom: 40px;
+}
+.team__item {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 40px;
+}
+.team__image {
+  max-width: 489px;
+}
+
+.team__image img {
+  max-width: 100%;
+  border-radius: 30px 30px 0px 0px;
+}
+
+.team__info {
+  background-color: #f9f8f8;
+  padding: 40px 27px;
+  border-radius: 0px 0px 40px 40px;
+}
+.team__name {
+  font-size: 25px;
+  color: #274c5b;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+.team__profession {
+  display: flex;
+  align-items: center;
+}
+.profession-team {
+  flex: 1 1 auto;
+  font-size: 22px;
+  font-family: "Yellowtail";
+  color: #68a47f;
+}
+.team__links {
+  display: flex;
+  gap: 10px;
+}
+.team__link img {
+  width: 24px;
+  height: 20px;
+}
+
+@media (max-width: 500px) {
+  .team__info {
+    padding: 30px 20px;
+  }
+
+  .team__name {
+    font-size: 22px;
+  }
+
+  .profession-team {
+    font-size: 20px;
+  }
+}
+
+/*============================================================*/
+
+.image-aboutUs {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.image-aboutUs img {
+  width: 130px;
+  height: 140px;
+}
+
+.aboutUs__image1 {
+  top: 0px;
+  left: 0px;
+}
+
+.aboutUs__image1 img {
+  width: 150px;
+  height: 150px;
+}
+
+.aboutUs__image2 {
+  left: 0px;
+  bottom: -100px;
+}
+.aboutUs__image2 img {
+  width: 150px;
+  height: 250px;
+}
+.aboutUs__image3 {
+  top: 0px;
+  right: 500px;
+}
+
+.aboutUs__image3 img {
+  width: 100px;
+  height: 100px;
+}
+
+.aboutUs__image4 {
+  top: 0px;
+  z-index: 2;
+}
+
+.aboutUs__image5 {
+  bottom: 0;
+  right: 500px;
+}
+
+.title-aboutUs {
+  font-size: 70px;
+  margin: 0 auto;
+  font-weight: 600;
+  align-items: center;
+  text-align: center;
+}
+
+@media (max-width: 1100px) {
+  .aboutUs__image3 {
+    top: 0px;
+    right: 0px;
+  }
+
+  .aboutUs__image5 {
+    bottom: 0;
+    right: 0px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .main__servicesUs,
+  .main__aboutUs {
+    padding-top: 130px;
+    height: 200px;
+  }
+
+  .title-aboutUs {
+    font-size: 35px;
+  }
+
+  .aboutUs__image2 {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .main__servicesUs,
+  .main__aboutUs {
+    height: 190px;
+    padding: 40px 0px;
+  }
+
+  .aboutUs__image1,
+  .aboutUs__image5 {
+    display: none;
+  }
+}
